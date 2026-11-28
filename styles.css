@@ -1,0 +1,18 @@
+/* CSS by John Siggers */
+/* Color Palette 
+    MysticNavy= #2F3951
+    RichBrown= #4A2E1B
+    WarmGray= #6E7278
+    BurntOrange= #BE5103
+    SoftOffWhite= #F4F1EA
+    Sienna= #A0522D
+    RichNavyBlue= #01063B
+*/
+
+/* Global (base) MOBILE FIRST */
+body {
+    display: grid;
+}
+
+
+
