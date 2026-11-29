@@ -12,7 +12,10 @@
 /* Global (base) MOBILE FIRST */
 body {
     display: grid;
-    background-color: black;
+    grid-template-columns: 1fr;
+    border: 0;
+    margin: 0;
+    background-color: wheat;
 }
 
 
