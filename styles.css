@@ -15,8 +15,135 @@ body {
     grid-template-columns: 1fr;
     border: 0;
     margin: 0;
-    background-color: wheat;
+    background-color: #2F3951;
+    background-image: url("Images/background1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header {
+    display: flex;
+}
+
+header h1 {
+    color: #ffffff;
+    font-family: 'space grotesk', sans-serif;
+
+}
+
+header p {
+    color: #0000ff;
+}
+
+/* Hamburger Menu */
+details .burger-icon {
+    transition: transform 0.1s;
+    display: block;
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    margin-left: auto;
+}
+
+details[open] .burger-icon {
+    transform: rotate(-45deg);
+}
+
+summary,
+details ul {
+    list-style-type: none;
+}
+
+summary,
+details {
+    border: 1px solid #808080;
+}
+
+details ul {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    min-width: 150px;
+}
+
+nav {
+    background-color: #020617;
+    margin-left: auto;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    padding: 0.5rem;
+    display: block;
+    border-left: 4px solid #38bdf8;
+    margin: .25rem;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    background-color: #334155;
 }
 
 
 
+
+
+
+footer {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+.social-media {
+    width: 100%;
+    display: block;
+}
+
+.social-media ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.social-media a {
+    display: block;
+    padding: 0.5rem;
+    margin: .25rem 0;
+    background-color: #334155;
+    border-left: 4px solid #38bdf8;
+    border-right: 4px solid #38bdf8;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.social-media a:hover {
+    background-color: #94a3b8;
+}
+
+.social-media i {
+    padding: .5px; 
+    transition: 0.4s ease-in-out; 
+    text-shadow: 0px 3px 4px rgba(54, 69, 79, 0.3);
+    cursor: pointer;
+    color:  #38bdf8;
+    text-decoration: none;
+    font-size: 25px;
+    
+}
+
+.social-media i:hover {text-shadow: 3px 4px 4px rgba(0, 0, 0, 0.6);
+    margin-left: .4px;
+    margin-top: -.5px;
+
+}
