@@ -3,6 +3,6 @@ J Siggers digital portfolio intended to display work in front-end web developmen
 
 siteMap - Home; About; Projects; Demo; Contact
 
-URL: 
+URL: https://jsigg248.github.io/JSiggersPortfolio/
 
 
